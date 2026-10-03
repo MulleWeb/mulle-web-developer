@@ -1,2 +1,2 @@
---nodetype 'tar' --marks no-singlephase --tag '${MULLE_WEB_TAG:-latest}' --url '${MULLE_WEB_URL:-https://github.com/MulleWeb/MulleWeb/archive/${MULLE_TAG}.tar.gz}' 'MulleWeb'
+--nodetype '${MULLE_WEB_FOUNDATION_NODETYPE:-tar}' --marks no-singlephase --branch '${MULLE_WEB_FOUNDATION_BRANCH}' --tag '${MULLE_WEB_FOUNDATION_TAG:-latest}' --url '${MULLE_WEB_FOUNDATION_URL:-https://github.com/MulleWeb/MulleWebFoundation/archive/${MULLE_TAG}.tar.gz}' 'MulleWebFoundation'
 
